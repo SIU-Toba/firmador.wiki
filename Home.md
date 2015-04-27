@@ -7,11 +7,11 @@ keytool -list -v -storetype Windows-MY
 ```
 
 Usando PKCS11, primero crear un archivo `pkcs11.cfg`
-
 ```
 name=ASECard
 library=c:/windows/system32/asepkcs.dll
 ```
-
 luego ejecutar
+```
 keytool -list -v -storetype PKCS11 -providerClass sun.security.pkcs11.SunPKCS11 -providerArg pkcs11.cfg
+```
