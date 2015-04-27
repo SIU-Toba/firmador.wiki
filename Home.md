@@ -1,3 +1,7 @@
+## Links de interes
+* [Recibo digital: normativa](http://www.trabajo.gob.ar/recibodigital)
+
+
 ## Ver que tiene el token usb
 
 Usando la API de Windows:
