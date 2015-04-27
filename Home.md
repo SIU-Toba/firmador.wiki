@@ -1,4 +1,5 @@
 ## Links de interes
+* [Applet firmador Java mas Pro](https://github.com/universitatjaumei/cryptoapplet)
 * [Recibo digital: normativa](http://www.trabajo.gob.ar/recibodigital)
 
 
